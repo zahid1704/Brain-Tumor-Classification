@@ -2,5 +2,16 @@ In this project, I used a modified VGG16 model to classify brain tumors from MRI
 
 
 # RUN: 1
+Dropout: 0.5
+Learning rate: 0.0004
+Epochs: 50
+Adam Optimizer 
+Test accuracy: 74.11%
+![train_validation_loss_1.png](assets/train_validation_loss_1.png)
+![test_loss_by_batches_1.png](assets/test_loss_by_batches_1.png)
 # RUN: 2
+![train_validation_loss_2.png](assets/train_validation_loss_2.png)
+![test_loss_by_batches_2.png](assets/test_loss_by_batches_2.png)
 # RUN: 3
+![train_validation_loss_3.png](assets/train_validation_loss_3.png)
+![test_loss_by_batches_3.png](assets/test_loss_by_batches_3.png)
