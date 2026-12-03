@@ -20,4 +20,5 @@ device = get_device()
 # Hyperparameters
 
 dropout = 0.5
-
+learning_rate = 0.0001
+num_epochs = 100
